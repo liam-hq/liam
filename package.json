@@ -50,7 +50,7 @@
   "pnpm": {
     "overrides": {
       "@radix-ui/react-dialog": "1.1.15",
-      "@vercel/fun>tar": "7.5.22",
+      "@vercel/fun>tar": "7.5.23",
       "cookie": "^0.7.0",
       "esbuild": "0.25.11",
       "express>body-parser": "2.4.0",
