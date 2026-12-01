@@ -54,7 +54,7 @@
       "cookie": "^0.7.0",
       "esbuild": "0.25.11",
       "express>body-parser": "2.4.0",
-      "next>postcss": "8.5.23",
+      "next>postcss": "8.5.33",
       "next>sharp": "0.35.5",
       "path-to-regexp": "8.3.0",
       "prismjs": "1.30.0",
