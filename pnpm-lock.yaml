@@ -10,7 +10,7 @@ overrides:
   cookie: ^0.7.0
   esbuild: 0.25.11
   express>body-parser: 2.4.0
-  next>postcss: 8.5.23
+  next>postcss: 8.5.35
   next>sharp: 0.35.5
   path-to-regexp: 8.3.0
   prismjs: 1.30.0
@@ -17286,7 +17286,7 @@ snapshots:
       '@next/env': 15.5.28
       '@swc/helpers': 0.5.15
       caniuse-lite: 1.0.30001817
-      postcss: 8.5.23
+      postcss: 8.5.35
       react: 19.1.1
       react-dom: 19.1.1(react@19.1.1)
       styled-jsx: 5.1.6(@babel/core@7.28.5)(react@19.1.1)
